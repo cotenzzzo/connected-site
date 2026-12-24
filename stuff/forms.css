@@ -1,0 +1,28 @@
+*{box-sizing:border-box}body{margin:0;color:#141414;font:15px/1.45 "Aktiv Grotesk Trial",Arial,sans-serif}a{color:inherit;text-underline-offset:3px}header,.row{display:flex;align-items:center;justify-content:space-between;gap:12px}header{padding:20px 4%;border-bottom:1px solid #222}header a:first-child{font:bold 23px "Aktiv Grotesk Trial",Arial;letter-spacing:-1.6px;text-decoration:none}main,#error{max-width:570px;margin:32px auto;padding:0 20px}h1{font-size:clamp(36px,6vw,48px);letter-spacing:-.06em;line-height:1;margin:18px 0}h2{font-size:24px;letter-spacing:-.04em}small,.hint{color:#626262;font-size:13px}label{display:block;margin:18px 0 8px}input,textarea,select,button,.cta{border:1px solid #aaa;border-radius:0;font:inherit;width:100%;padding:11px;color:inherit;background:white;margin-top:6px}input[type=checkbox]{width:auto;margin:0 8px 0 0;accent-color:#154df6}button,.cta{background:#101010;color:white;border:1px solid #111;cursor:pointer;text-align:center;display:block;text-decoration:none}button:hover,.cta:hover{background:#164ffc;color:white}button:disabled{opacity:.5}.light{background:white;color:black}.blue{color:#154df6;font-size:13px}.note{border-left:3px solid #154df6;padding:10px 14px;background:#f1f5ff;font-size:14px}.row>*{flex:1}.pics{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.pics img{width:80px;height:100px;object-fit:cover}.pics button{width:auto;border:2px solid transparent;padding:2px;background:white}.pics button.on{border-color:blue}#error{position:sticky;bottom:0;background:#ffece7;color:#9e2700;padding:14px}#error:empty{display:none}.wide{max-width:1100px}.split{display:grid;grid-template-columns:31% 1fr;gap:32px}.queue button{text-align:left;overflow-wrap:anywhere}.queue button.selected{background:#164ffc;color:white}.cover{width:100%;height:280px;object-fit:contain;background:#f5f5f5}.person{display:flex;gap:14px;align-items:center;overflow-wrap:anywhere}.person img{width:74px;height:86px;object-fit:cover}.review{overflow-wrap:anywhere}details{margin-top:20px}summary{cursor:pointer}form{margin-bottom:40px}.card{border-bottom:1px solid #ddd;padding:12px 0}.card span{float:right;color:#164ffc}.tags{display:flex;gap:6px;flex-wrap:wrap;margin:15px 0}.tags button{width:auto;padding:7px;font-size:13px}
+@media(max-width:720px){.split{display:block}.queue{display:flex;gap:5px;overflow:auto;margin-bottom:18px}.queue button{min-width:170px}.row{flex-wrap:wrap}.wide{margin-top:15px}}
+[hidden]{display:none!important}.specs{border-top:1px solid #dedede;margin-top:18px}.card{overflow-wrap:anywhere}.card span{margin-left:10px}
+.shots{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:22px 0 10px}
+.shots>div{position:relative;min-width:0;text-align:center}
+.shots strong,.shots small{display:block;font-size:clamp(11px,2.9vw,14px);line-height:1.2}
+.shots small{margin-top:4px;font-size:11px}
+.shots .slot{position:relative;display:grid;place-items:center;aspect-ratio:4/5;background:#f2f5fc;border:1px dashed #a7b7db;border-radius:9px;margin:0 0 9px;overflow:hidden;color:#154df6;font-size:25px}
+.slot img,.slot input{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.slot input{opacity:0;margin:0;cursor:pointer;z-index:1}
+.slot:focus-within{outline:2px solid blue}
+.shots button{position:absolute;z-index:2;right:-4px;top:-5px;width:28px;height:28px;padding:0;border:0;margin:0;border-radius:50%;font-size:20px}
+#shotHint,.fine,.place{display:block;font-size:13px;color:#545454}
+#listing input:not([type=checkbox]){border-radius:7px;border-color:#cdd1db;font-size:16px}
+#listing .pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+#listing .pair label{min-width:0}
+#listing .place{margin:12px 0 16px}
+#listing label:has(input[type=checkbox]){font-size:13px;margin-top:10px}
+#listing button[type=submit]{border-radius:7px;margin:18px auto 12px}
+.fine{text-align:center}
+
+[hidden]{display:none!important}
+.variantRow{display:grid;grid-template-columns:1fr 1.6fr 65px 30px;align-items:end;gap:6px;margin-bottom:12px}
+.variantRow label{margin:0;min-width:0}
+.variantRow input{padding:9px 6px;width:100%;min-width:0}
+.variantRow button{margin:0 0 4px;padding:5px;background:none;color:#111;font-size:22px}
+#variantBox{margin:14px 0;padding:0 0 10px;border-block:1px solid #ddd;font-size:14px}
+@media(max-width:760px){input,select,textarea{font-size:16px!important}}
